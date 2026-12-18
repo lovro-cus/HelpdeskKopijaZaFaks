@@ -22,10 +22,11 @@ const MACHINE = ["/api/cron", "/api/webhooks"];
 const PORTAL = ["/portal"];
 
 /**
- * Predstavitev hevristične evalvacije (predmet VUI): statična stran iz
- * public/vui, brez podatkov iz aplikacije — dostopna brez prijave.
+ * Statične predstavitve za faks, brez podatkov iz aplikacije — dostopne brez
+ * prijave: hevristična evalvacija (VUI, public/vui) in naloge 5–8 pri OPP
+ * (public/opp).
  */
-const PRESENTATION = ["/vui"];
+const PRESENTATION = ["/vui", "/opp"];
 
 export function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;

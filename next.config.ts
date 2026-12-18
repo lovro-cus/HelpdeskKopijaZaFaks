@@ -42,8 +42,11 @@ const nextConfig: NextConfig = {
     return [{ source: "/:path*", headers: securityHeaders }];
   },
   async rewrites() {
-    // Predstavitev za VUI: /vui namesto /vui/index.html.
-    return [{ source: "/vui", destination: "/vui/index.html" }];
+    // Predstavitvi za faks: /vui in /opp namesto …/index.html.
+    return [
+      { source: "/vui", destination: "/vui/index.html" },
+      { source: "/opp", destination: "/opp/index.html" },
+    ];
   },
 };
 
